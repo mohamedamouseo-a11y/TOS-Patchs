@@ -32,7 +32,7 @@ New immutable asset names are used to avoid stale cached v50/v12 assets. No rest
 ## Verification
 - Syntax checks passed for both adapters, SettingsPage chunk, and App chunk.
 - Local nginx returned HTTP 200 for `/settings/` and every versioned asset.
-- Headless Chromium rendered both cards from the actual deployed Arabic adapter in Overview and All Connections. Desktop fixture: 1280px, two columns, no horizontal overflow. Mobile breakpoint fixture: 500px (below 640px), one column, no horizontal overflow; the same media rule applies at 390px.
+- Headless Chromium rendered both cards from the actual deployed Arabic adapter in Overview and All Connections. Desktop fixture: 1280px, two columns, no horizontal overflow. Mobile emulation at exactly 390px: one column, scrollWidth 390, no horizontal overflow.
 - No real account was connected and no credentials were stored.
 
 ## Rollback
