@@ -29,6 +29,9 @@ Both sections render the two cards. The MCP Center sidebar was not modified.
 
 New immutable asset names are used to avoid stale cached v50/v12 assets. No restart or backend change was needed. No sidebar code was changed.
 
+## Repository payload
+The exact six deployed files are stored under this package's `payload/` directory, including the updated Settings entry and all versioned runtime assets. `deployment.patch` records their hashes, routes, validation, and rollback instructions.
+
 ## Verification
 - Syntax checks passed for both adapters, SettingsPage chunk, and App chunk.
 - Local nginx returned HTTP 200 for `/settings/` and every versioned asset.
