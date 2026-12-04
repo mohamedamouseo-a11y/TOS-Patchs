@@ -24,7 +24,7 @@ The Settings entry import map now selects the versioned v51 App bundle. That bun
 ## Verification
 - `node --check` passed for both adapters, SettingsPage chunk, and App chunk.
 - Local nginx/HTTPS Host-header requests returned HTTP 200 for `/settings/` and all five versioned assets.
-- Headless Chromium rendered both Salla and Shopify cards from the actual deployed Arabic adapter in Overview and All Connections. Desktop fixture: 1280px, 2 columns, no horizontal overflow. Mobile breakpoint fixture: 500px (below 640px), 1 column, no horizontal overflow. The same CSS media rule applies at 390px.
+- Headless Chromium rendered both Salla and Shopify cards from the actual deployed Arabic adapter in Overview and All Connections. Desktop fixture: 1280px, 2 columns, no horizontal overflow. Mobile emulation at exactly 390px: 1 column, scrollWidth 390, no horizontal overflow.
 - No logged-in owner browser session was available to automate a full TOS shell session; the actual component module was rendered in a browser harness with the MCP state API stubbed.
 
 ## Rollback
