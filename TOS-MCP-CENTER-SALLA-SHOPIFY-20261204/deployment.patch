@@ -1,0 +1,65 @@
+--- a/assets/McpCenterImportedPage-v3.js
++++ b/assets/McpCenterImportedPage-v3.js
+@@ -33,5 +33,20 @@
+  else if(tab==="meta")body=h(React.Fragment,null,h(Panel,{title:"Meta Ads"},h(Table,{headers:[t("الحساب","Account"),t("معرف الحساب","Account ID"),t("نوع التفويض","Authorization"),t("الأدوات","Tools")],rows:arr(meta.connections).map(c=>[c.name,c.selectedAccountId,c.authMethod,c.toolCount]),empty})),h(Panel,{title:t("الحسابات المطلوبة","Requested accounts")},h(Table,{headers:[t("الحساب","Account"),t("المعرف","ID"),t("الحالة","State")],rows:arr(meta.requestedAccounts).map(c=>[c.name,c.adAccountId,c.state]),empty})));
+  else if(tab==="contra")body=h(Panel,{title:"Contra"},h("p",null,t("بيانات الربط محفوظة في النسخة المنقولة. خدمة Contra التابعة لم تُفعّل على TOS بعد.","Connection data is preserved in the import. The separate Contra service is not activated on TOS.")));
+  else body=h(Panel,{title:t("الأمان والصلاحيات","Security & access")},h(Details,{items:[[t("تسجيل الدخول","Authentication"),"TOS"],[t("الدور المسموح","Allowed role"),"SUPER_ADMIN"],[t("تنفيذ الأوامر","Tool execution"),t("غير مفعّل","Disabled")],[t("Passkey الأصلي","Original passkey"),t("مرتبط بنطاق الشامل","Bound to Alshamel origin")]]}),h("p",null,t("الأسرار وملفات التفويض الأصلية لا تظهر في المتصفح. الموديول القديم والنسخة الأصلية لم يتغيرا.","Original secrets and authorization files are not exposed. The old module and source remain unchanged.")));
+- return h("div",{className:"mcp-native-v3"},h("div",{className:"mcp3-heading"},h("div",null,h("h2",null,"MCP Center"),h("p",null,t("إدارة الاتصالات والتكاملات داخل TOS","Connections and integrations inside TOS"))),h("div",{style:{display:"flex",gap:"8px",flexWrap:"wrap",alignItems:"center"}},h("a",{className:"mcp3-btn",href:"https://alshamel.tamiyouz.com/mcp-center/",target:"_blank",rel:"noopener noreferrer",style:{textDecoration:"none"},title:t("يفتح الإدارة الأصلية بتسجيل دخول مستقل على الشامل","Opens original management with separate sign-in on Alshamel")},t("الإدارة الكاملة على الشامل ↗","Full management on Alshamel ↗")),h("button",{className:"mcp3-btn",onClick:()=>setRevision(x=>x+1)},t("تحديث العرض","Refresh view")))),h("div",{className:"mcp3-notice",role:"status"},t("نسخة البيانات المستوردة · للقراءة فقط. حالة الربط ليست فحصًا حيًا؛ التنفيذ وتغيير التفويضات غير مفعّلين.","Imported snapshot · Read-only. Connection states are not live checks; execution and authorization changes are disabled.")),h("nav",{className:"mcp3-tabs","aria-label":"MCP Center"},tabs.map(([id,a,e])=>h("button",{type:"button",key:id,"aria-current":tab===id?"page":undefined,onClick:()=>{setTab(id);setQuery("")}},t(a,e)))),["overview","ssh","ftp","connections","oauth"].includes(tab)&&h("label",{className:"mcp3-search"},t("بحث","Search"),h("input",{value:query,onChange:e=>setQuery(e.target.value),placeholder:t("ابحث في البيانات المستوردة","Search imported data")})),body);
++ return h("div",{className:"mcp-native-v3"},h("div",{className:"mcp3-heading"},h("div",null,h("h2",null,"MCP Center"),h("p",null,t("إدارة الاتصالات والتكاملات داخل TOS","Connections and integrations inside TOS"))),h("div",{style:{display:"flex",gap:"8px",flexWrap:"wrap",alignItems:"center"}},h("a",{className:"mcp3-btn",href:"https://alshamel.tamiyouz.com/mcp-center/",target:"_blank",rel:"noopener noreferrer",style:{textDecoration:"none"},title:t("يفتح الإدارة الأصلية بتسجيل دخول مستقل على الشامل","Opens original management with separate sign-in on Alshamel")},t("الإدارة الكاملة على الشامل ↗","Full management on Alshamel ↗")),h("button",{className:"mcp3-btn",onClick:()=>setRevision(x=>x+1)},t("تحديث العرض","Refresh view")))),h("section",{className:"mcp3-marketplace-grid","aria-label":t("موصلات المتاجر","Store connectors")},
++ h("article",{className:"mcp3-panel mcp3-marketplace-card"},
++  h("div",{className:"mcp3-marketplace-title"},h("h3",null,"Salla · Store"),h("span",{className:"mcp3-marketplace-tag"},"Remote HTTP")),
++  h("p",null,t("سيرفر MCP الرسمي لمتجر سلة. Auth: OAuth (تسجيل دخول سلة) — التاجر يوافق في المتصفح؛ لا حاجة إلى لصق توكن أو إنشاء OAuth app خاص.","Official Salla Store MCP server. Auth: OAuth (Sign in with Salla); the merchant approves in the browser. No pasted token or custom OAuth app.")),
++  h("div",{className:"mcp3-marketplace-endpoint",dir:"ltr"},"https://mcp.salla.dev/mcp"),
++  h("div",{className:"mcp3-marketplace-actions"},
++   h("a",{className:"mcp3-btn",href:"https://mcp.salla.dev/mcp",target:"_blank",rel:"noopener noreferrer"},t("Connect · OAuth","Connect · OAuth")),
++   h("a",{className:"mcp3-marketplace-link",href:"https://salla.com/en/tools/ai-prompts/connect-ai",target:"_blank",rel:"noopener noreferrer"},t("دليل التوصيل الرسمي","Official connection guide"))),
++  h("p",{className:"mcp3-marketplace-footnote"},t("يبدأ اعتماد OAuth عند فتح نقطة الاتصال من عميل MCP متوافق.","OAuth consent is initiated by a compatible MCP client when it connects to this endpoint.")),
++  h("p",{className:"mcp3-marketplace-footnote"},t("خيار منفصل للشركاء (ليس بيانات المتجر): ","Separate partner option (not store data): "),h("a",{href:"https://partners.mcp.salla.dev",target:"_blank",rel:"noopener noreferrer"},"partners.mcp.salla.dev")," · OAuth 2.1 PKCE · ",t("جلسة تقارب 14 يومًا","approximately 14-day session"))),
++ h("article",{className:"mcp3-panel mcp3-marketplace-card"},
++  h("div",{className:"mcp3-marketplace-title"},h("h3",null,"Shopify"),h("span",{className:"mcp3-marketplace-tag"},t("الموصل الرسمي","Official connector"))),
++  h("p",null,t("عبر الموصل الرسمي؛ الربط المباشر بـ Shopify MCP غير متاح للعامة بعد. لا يوجد حقل اعتماد أو Admin API token هنا.","Use the official connector; direct Shopify MCP access is not publicly available yet. No credential field or Admin API token is provided here.")),
++  h("div",{className:"mcp3-marketplace-actions"},h("a",{className:"mcp3-btn",href:"https://chatgpt.com/plugins/shopify",target:"_blank",rel:"noopener noreferrer"},t("فتح موصل Shopify الرسمي","Open official Shopify connector"))),
++  h("p",{className:"mcp3-marketplace-footnote"},t("للمطورين فقط: Shopify Dev MCP للوثائق وSchema والتحقق، يعمل محليًا عبر Node ولا يصل إلى بيانات المتجر.","For developers only: Shopify Dev MCP provides docs, schema and validation; it runs locally with Node and does not access store data.")),
++  h("a",{className:"mcp3-marketplace-link",href:"https://shopify.dev/docs/apps/build/devmcp",target:"_blank",rel:"noopener noreferrer"},"Shopify Dev MCP documentation"))),h("div",{className:"mcp3-notice",role:"status"},t("نسخة البيانات المستوردة · للقراءة فقط. حالة الربط ليست فحصًا حيًا؛ التنفيذ وتغيير التفويضات غير مفعّلين.","Imported snapshot · Read-only. Connection states are not live checks; execution and authorization changes are disabled.")),h("nav",{className:"mcp3-tabs","aria-label":"MCP Center"},tabs.map(([id,a,e])=>h("button",{type:"button",key:id,"aria-current":tab===id?"page":undefined,onClick:()=>{setTab(id);setQuery("")}},t(a,e)))),["overview","ssh","ftp","connections","oauth"].includes(tab)&&h("label",{className:"mcp3-search"},t("بحث","Search"),h("input",{value:query,onChange:e=>setQuery(e.target.value),placeholder:t("ابحث في البيانات المستوردة","Search imported data")})),body);
+ }
+--- a/tos-mcp-native-v3.css
++++ b/tos-mcp-native-v3.css
+@@ -35,3 +35,16 @@
+ /* MCP focus navigation: back to the complete Settings menu. */
+ .tos-mcp-back-settings{display:flex;align-items:center;gap:7px;width:100%;padding:8px 9px;margin:0 0 7px;min-height:34px;border:0;border-radius:9px;background:transparent;color:var(--mnav-ink);text-align:start;font-size:11px;font-weight:700;cursor:pointer;transition:background .15s,color .15s}
+ .tos-mcp-back-settings:hover{background:var(--mnav-hover);color:var(--mnav-active)}.tos-mcp-back-settings:focus-visible{outline:2px solid #b58a48;outline-offset:1px}.tos-mcp-back-settings svg{flex:none}.tos-mcp-branch.is-compact .tos-mcp-back-settings{justify-content:center;padding:8px 3px}
++
++/* Store MCP connector cards — isolated to MCP Center, responsive at 640px. */
++.mcp-native-v3 .mcp3-marketplace-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
++.mcp-native-v3 .mcp3-marketplace-card{display:flex;flex-direction:column;align-items:flex-start;gap:11px;min-width:0}
++.mcp-native-v3 .mcp3-marketplace-title{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-width:0}
++.mcp-native-v3 .mcp3-marketplace-title h3{margin:0}
++.mcp-native-v3 .mcp3-marketplace-tag{flex:none;border:1px solid var(--m-line);border-radius:999px;padding:4px 9px;color:var(--m-muted);font-size:11px;font-weight:700}
++.mcp-native-v3 .mcp3-marketplace-endpoint{max-width:100%;overflow-wrap:anywhere;font:12px/1.6 ui-monospace,monospace;color:var(--m-muted)}
++.mcp-native-v3 .mcp3-marketplace-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
++.mcp-native-v3 .mcp3-marketplace-actions a,.mcp-native-v3 .mcp3-marketplace-link{overflow-wrap:anywhere}
++.mcp-native-v3 .mcp3-marketplace-link{font-size:12px;color:var(--m-accent);text-decoration:underline;text-underline-offset:3px}
++.mcp-native-v3 .mcp3-marketplace-footnote{font-size:12px!important;margin:0!important}
++@media(max-width:640px){.mcp-native-v3 .mcp3-marketplace-grid{grid-template-columns:minmax(0,1fr)}.mcp-native-v3 .mcp3-marketplace-card{padding:14px}.mcp-native-v3 .mcp3-marketplace-actions{width:100%}.mcp-native-v3 .mcp3-marketplace-actions .mcp3-btn{max-width:100%;white-space:normal}}
+--- a/index.html
++++ b/index.html
+@@ -305,7 +305,7 @@
+ <link rel="stylesheet" href="/tos-module-sidebar-order-v6a.css">
+ <script type="application/tos-workspace-script" defer data-src="/tos-media-buyer-sidebar-bridge-v13.js"></script>
+ <script type="application/tos-workspace-script" defer data-src="/tos-module-sidebar-order-v8.js"></script>
+-<link rel="stylesheet" href="/tos-mcp-native-v3.css?v=focus9">
++<link rel="stylesheet" href="/tos-mcp-native-v3.css?v=focus10-salla-shopify">
+ <link rel="stylesheet" href="/ramzy-vault-dark-input-v1.css?v=20261204-1">
+ <script data-tos-route-assets="tws-v2-validated">
+ (function(){"use strict";
+--- a/settings/index.html
++++ b/settings/index.html
+@@ -306,7 +306,7 @@
+ <link rel="stylesheet" href="/tos-module-sidebar-order-v6a.css">
+ <script type="application/tos-workspace-script" defer data-src="/tos-media-buyer-sidebar-bridge-v13.js"></script>
+ <script type="application/tos-workspace-script" defer data-src="/tos-module-sidebar-order-v8.js"></script>
+-<link rel="stylesheet" href="/tos-mcp-native-v3.css?v=focus9">
++<link rel="stylesheet" href="/tos-mcp-native-v3.css?v=focus10-salla-shopify">
+ <link rel="stylesheet" href="/ramzy-vault-dark-input-v1.css?v=20261204-1">
+ <script data-tos-route-assets="tws-v2-validated">
+ (function(){"use strict";
