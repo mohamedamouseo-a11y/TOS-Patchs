@@ -20,7 +20,7 @@ Deployed live-first on 2026-12-04 to active TOS release `tos-phase080-ramzy-plug
 ## Validation
 - `node --check` passed.
 - Live HTTP returned 200 for Settings HTML, component module, and versioned stylesheet; served module contained both card labels.
-- CSS uses two columns above 640px and one column at 640px and below.
+- Headless Chromium verified desktop at 1280px: two columns, scrollWidth 1280 (no horizontal overflow). Mobile emulation at exactly 390px: one column, scrollWidth 390 (no horizontal overflow).
 - No credentials were entered, stored, or connected. Salla OAuth is initiated by a compatible MCP client, not by a browser-only HTML link.
 
 ## Rollback
