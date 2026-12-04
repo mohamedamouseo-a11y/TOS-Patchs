@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+<script type="importmap" data-mcp-settings-early="v2">{"imports":{"/assets/App-D_Dp_kCx.js":"/assets/App-docs-phase11-20261129-main-v3-fixed14-mcp-settings-v1-mcp-premium-v13-tws-graph-fix-v51-mcp-phase2-3-native-v13-salla-shopify.js"}}</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f6f4" />
+    <link rel="icon" href="/favicon.ico?v=20261106b" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261106b" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=20261106b" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261106b" />
+    <title>TOS</title>
+    <style>
+      @keyframes tos-boot-spin { to { transform: rotate(360deg); } }
+      html.dark #tos-boot-status { background:#111113 !important; color:#f4f4f5 !important; }
+      html.dark #tos-boot-status span { color:#a1a1aa !important; }
+      html.dark #tos-boot-retry { background:#f4f4f5 !important; color:#18181b !important; }
+      [hidden] { display:none !important; }
+      @media (prefers-reduced-motion: reduce) { #tos-boot-status [aria-hidden="true"] { animation:none !important; } }
+    </style>
+    <script>
+      (function () {
+        var THEME_KEY = "tamiyouz-theme";
+        try {
+          var theme = localStorage.getItem(THEME_KEY);
+          if (!theme) {
+            theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+          if (theme === "dark") document.documentElement.classList.add("dark");
+          var userChoice = localStorage.getItem("tamiyouz-language-user-choice");
+          var lang = (userChoice === "ar" || userChoice === "en") ? userChoice : localStorage.getItem("tamiyouz-language");
+          if (lang !== "ar" && lang !== "en") lang = "ar";
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script data-tos-critical-render-v2>
+      (function () {
+        var href = "https://fonts.googleapis.com/css2?family=Cairo:wght@400..900&family=Inter:wght@400..900&display=swap";
+        function loadFontsAfterFirstPaint() {
+          if (document.querySelector('link[data-tos-fonts-async]')) return;
+          var link = document.createElement("link");
+          link.rel = "stylesheet";
+          link.href = href;
+          link.dataset.tosFontsAsync = "v2";
+          document.head.appendChild(link);
+        }
+        window.addEventListener("DOMContentLoaded", function () {
+          requestAnimationFrame(function () { requestAnimationFrame(loadFontsAfterFirstPaint); });
+        }, { once: true });
+      })();
+    </script>
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400..900&family=Inter:wght@400..900&display=swap" rel="stylesheet" /></noscript>
+    <link rel="stylesheet" href="/tos-login-premium-v2-20261106.css" />
+    <link rel="stylesheet" href="/tos-login-bilingual-v3-20261106.css" />
+    <link rel="stylesheet" href="/tos-login-form-only-v5-20261106.css" />
+      <link rel="stylesheet" data-ramzy-provider-monitor="v100" href="/ramzy-model-provider-live-v100.css?v=20261112-1" />
+    <link rel="stylesheet" data-ramzy-backups-dark="v1" href="/ramzy-backups-identity-dark-v1.css?v=20261119a" />
+    <script type="application/tos-workspace-script" defer data-ramzy-provider-monitor="v100" data-src="/ramzy-model-provider-live-v100.js?v=20261112-1"></script>
+    <link rel="stylesheet" data-ramzy-backups-contrast="v11" href="/ramzy-backups-contrast-v11.css?v=20261119b" />
+  <link rel="stylesheet" data-ramzy-hub-backups-dark="v1" href="/ramzy-integrations-backups-dark-v1.css?v=20261119-1818" />
+  <link rel="stylesheet" data-ramzy-welcome-backups-dark="v1" href="/ramzy-welcome-backups-dark-v1.css?v=20261119c" />
+  <link rel="stylesheet" href="/tos-sidebar-cleanup-v1.css?v=20261119-1630" data-tos-sidebar-cleanup="v1" />
+  <script type="application/tos-workspace-script" defer data-src="/tos-sidebar-cleanup-v1.js?v=20261119-1630" data-tos-sidebar-cleanup="v1"></script>
+  <link rel="stylesheet" data-ramzy-telegram-personal="v1" href="/ramzy-telegram-personal-v1.css?v=20261119v1" />
+  <script type="application/tos-workspace-script" defer data-ramzy-telegram-personal="v1" data-src="/ramzy-telegram-personal-v1.js?v=20261119-v2"></script>
+  <link rel="stylesheet" data-ramzy-dark-readability="v13" href="/ramzy-dark-readability-v13.css?v=20261119d" />
+  <link rel="stylesheet" data-ramzy-telegram-form-contrast="v11" href="/ramzy-telegram-form-contrast-v11.css?v=20261119-1728" />
+  <link rel="stylesheet" data-ramzy-telegram-country-picker="v2" href="/ramzy-telegram-country-picker-v2.css?v=20261119-v2" />
+  <link rel="stylesheet" data-tos-thrs-reference="v41" href="/thrs-settings-reference-v41.css?v=20261119-v41b" />
+  <link rel="stylesheet" data-tos-thrs-backups-palette="v42" href="/thrs-backups-dark-palette-v42.css?v=20261119-v42a" />
+  <link rel="stylesheet" data-tos-thrs-gold-status="v43" href="/thrs-backups-gold-status-v43.css?v=20261119-v43a" />
+  <link rel="stylesheet" data-ramzy-settings-backups="v11" href="/ramzy-settings-backups-graphite-v11.css?v=20261119-v11a" />
+  <link rel="stylesheet" data-ramzy-settings-interiors="v12" href="/ramzy-settings-interiors-graphite-v12.css?v=20261119-v12a" />
+  <link rel="stylesheet" data-tos-thrs-sidebar-visibility="v1" href="/thrs-sidebar-visibility-v1.css?v=20261119-v1a" />
+  <link rel="stylesheet" data-tos-sla-unified="v1" href="/sla-unified-hub-v1.css?v=20261119-v1a" />
+  <script type="application/tos-workspace-script" defer data-tos-sla-unified="v1" data-src="/sla-unified-hub-v1.js?v=20261119-v1a"></script>
+    <script data-tos-sla-legacy-route="v1">
+      (function () {
+        if (window.location.pathname.replace(/\/+$/, "") !== "/sla-advanced") return;
+        window.history.replaceState({ ...(window.history.state || {}), tosPage: "settings", tosSettingsSection: "sla" }, "", "/settings#sla");
+      })();
+    </script>
+<link rel="stylesheet" data-tos-ramzy-upwork-v1 href="/ramzy-upwork-superadmin-v1.css?v=20261119v1" />
+<link rel="stylesheet" data-ramzy-integrations-premium-logos="v13" href="/ramzy-integrations-brand-premium-v13.css?v=20261119-v13a" />
+<link rel="stylesheet" data-upwork-local-mcp="v1" href="/ramzy-upwork-local-bridge-v1.css?v=20261120-1" />
+<script type="application/tos-workspace-script" defer data-src="/ramzy-upwork-local-bridge-v1.js?v=20261120-1"></script>
+<link rel="stylesheet" data-ramzy-settings-v21="1" href="/ramzy-settings-v21-first-phase.css?v=20261120-1" />
+<link rel="stylesheet" data-ramzy-settings-v22="1" href="/ramzy-settings-v22-tabs.css?v=20261120-1" />
+<link rel="stylesheet" data-ramzy-settings-v23="1" href="/ramzy-settings-v23-models.css?v=20261120-1" />
+<link rel="stylesheet" data-ramzy-settings-v232="1" href="/ramzy-settings-v232-behavior.css?v=20261120-1" />
+<link rel="stylesheet" data-ramzy-settings-v233="1" href="/ramzy-settings-v233-automation.css?v=20261120-1" />
+  <link rel="stylesheet" href="/ramzy-design-tokens-v1.css?v=20261126-1" />
+  <link rel="stylesheet" href="/ramzy-design-sample-v1.css?v=20261126-1" />
+  <link rel="stylesheet" href="/ramzy-live-avatar-v1-size92-20261130.css?v=1" data-ramzy-live-avatar="v1" />
+<script type="application/tos-workspace-script" defer data-src="/ramzy-live-avatar-v1-20261130.js?v=1" data-ramzy-live-avatar="v1"></script>
+<link rel="stylesheet" href="/ramzy-settings-backups-parity-v2.css?v=20261130-v40filters1" data-ramzy-settings-backups-parity="v2" />
+  <script type="importmap">{"imports":{"/assets/index-stGlirmu.js":"/assets/index-stGlirmu-passkey-native-v26.js","/assets/App-D_Dp_kCx.js":"/assets/App-docs-phase11-20261129-main-v3-fixed14-mcp-settings-v1-mcp-premium-v13-tws-graph-fix-v51-mcp-phase2-3-native-v13-salla-shopify.js","/assets/TwsShareViewer-BYDxRYB4.js":"/assets/TwsShareViewer-phase9-main-v1.js","/assets/RamzyAssistant-8nYMy5Mj.js":"/assets/RamzyAssistant-avatar92-main-20261130-scopedapproval-v12.js","/assets/index-stGlirmu.js?v=20261201-backend-stability-a2":"/assets/index-stGlirmu-passkey-native-v26.js"}}</script>
+<script data-tos-floating-corner-reset="v3">
+(function(){
+  try {
+    var user = JSON.parse(localStorage.getItem("tamiyouz_user") || "null");
+    if (!user || !user.id) return;
+    var id = String(user.id), width = window.innerWidth || 390, height = window.innerHeight || 844;
+    var mobile = width <= 767;
+    var bucket = mobile ? "mobile" : "desktop";
+    var ramzySize = mobile ? 36 : 56;
+    var ramzyX = mobile ? width - ramzySize - 6 : width - 272 - ramzySize - 36;
+    var ramzyY = mobile ? height - ramzySize - 70 : height - ramzySize - 90;
+    var ramzyKey = "tos.ramzy.position." + id;
+    var ramzyMarker = "tos.ramzy.position.corner.v3." + id + "." + bucket;
+    if (!localStorage.getItem(ramzyMarker)) {
+      localStorage.setItem(ramzyKey, JSON.stringify({ x: Math.max(8, ramzyX), y: Math.max(8, ramzyY) }));
+      localStorage.setItem(ramzyMarker, "1");
+    }
+    var tcsSize = mobile ? 40 : 56;
+    var tcsX = mobile ? width - tcsSize - 6 : 12;
+    var tcsY = height - tcsSize - (mobile ? 12 : 12);
+    var tcsKey = "tos.tcs.launcher.position.v2." + id;
+    var tcsMarker = "tos.tcs.launcher.corner.v3." + id + "." + bucket;
+    if (!localStorage.getItem(tcsMarker)) {
+      localStorage.setItem(tcsKey, JSON.stringify({ x: Math.max(8, tcsX), y: Math.max(8, tcsY) }));
+      localStorage.setItem(tcsMarker, "1");
+    }
+  } catch (error) {}
+})();
+</script>
+<script defer src="/tos-mobile-scroll-cues-v1.js?v=20261202-12"></script>
+<script data-tws-preload-diagnostics="v1">
+(function(){
+ if(window.__twsPreloadDiagnosticsV1)return;
+ window.__twsPreloadDiagnosticsV1=true;
+ window.addEventListener('vite:preloadError',function(e){
+  var p=e.payload||{};
+  console.error('PRELOAD_FAIL',p.message,p.stack,p);
+ });
+ window.addEventListener('error',function(e){
+  console.error('TWS_RUNTIME_ERROR',e.message,e.filename,e.lineno,e.colno,e.error&&e.error.stack);
+ },true);
+ window.addEventListener('unhandledrejection',function(e){
+  console.error('TWS_UNHANDLED_REJECTION',e.reason&&e.reason.message,e.reason&&e.reason.stack);
+ });
+})();
+</script>
+<script data-tos-settings-canary-route="phase2-3-v50">(function(){if(location.pathname==="/settings/index.canary.html"){history.replaceState(history.state||{},"","/settings/?mcp-canary=phase2-3-v50");}})();</script>
+<script type="module" crossorigin src="/assets/index-stGlirmu-passkey-native-v26.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BM3Ffeng.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-lucide-DRSpuuzV.js">
+  <link rel="modulepreload" crossorigin href="/assets/fileNameEncoding-DikDEujJ.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-react-DoR2Uh7t.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CWhpTx1u.css">
+<link rel="stylesheet" href="/ramzy-chat-approval-card-20261130-v9.css"><script data-tws-boot-fast>
+(function(){
+  if(!(location.pathname.startsWith("/tws")||location.pathname.startsWith("/tws-casual-runtime")))return;
+  document.documentElement.dataset.twsBoot="1";
+  if(navigator.connection?.saveData)return;
+  // Do not inject modulepreload links here: the browser was reporting a parse
+  // failure from this appendChild path before the app mounted. The entry module
+  // owns its dependency graph; only preload the TWS stylesheet.
+  const style=document.createElement("link");
+  style.rel="stylesheet";
+  style.href="/assets/TwsPage-BeF2lSHN.css";
+  style.onerror=()=>console.error("[TWS boot] stylesheet preload failed",style.href);
+  try{document.head.appendChild(style)}catch(error){console.error("[TWS boot] stylesheet preload rejected",error)}
+})();
+</script>
+<link rel="stylesheet" href="/tos-tsm-core-v1.css">
+
+
+
+
+<link rel="stylesheet" href="/tos-mobile-390-polish-v1.css?v=20261202-14">
+</head>
+  <body>
+    <div id="root">
+      <div id="tos-boot-status" role="status" aria-live="polite" style="min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:#f6f6f4;color:#292524;font-family:Cairo,Inter,Arial,sans-serif;text-align:center">
+        <div style="width:min(100%,340px)">
+          <div aria-hidden="true" style="width:32px;height:32px;margin:0 auto 18px;border:3px solid #e7ded0;border-top-color:#ad843b;border-radius:50%;animation:tos-boot-spin .8s linear infinite"></div>
+          <strong style="display:block;font-size:16px">جاري فتح نظام تميز...</strong>
+          <span style="display:block;margin-top:8px;color:#78716c;font-size:12px">Preparing your workspace</span>
+          <div id="tos-boot-recovery" hidden style="margin-top:20px">
+            <p style="font-size:12px;line-height:1.8">التحميل يستغرق وقتًا أطول من المعتاد. يمكنك إعادة المحاولة.</p>
+            <button type="button" id="tos-boot-retry" style="cursor:pointer;border:0;border-radius:12px;padding:10px 18px;background:#292524;color:#fff;font-weight:700;font-family:inherit">إعادة تحميل الصفحة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script data-tos-boot-recovery-v3>
+      (function () {
+        // Only act while the static HTML boot placeholder is still visible.
+        // Keep OAuth cookies, auth state, localStorage and all user data untouched.
+        var KEY = "__tos_boot_retry_v3";
+        var STAMP = "20261110b";
+        function waiting() {
+          var status = document.getElementById("tos-boot-status");
+          return Boolean(status && status.isConnected);
+        }
+        function showRetry() {
+          var panel = document.getElementById("tos-boot-recovery");
+          if (panel && waiting()) panel.hidden = false;
+        }
+        function freshNavigation(manual) {
+          if (!waiting()) return;
+          showRetry();
+          try {
+            if (!manual && sessionStorage.getItem(KEY) === STAMP) return;
+            sessionStorage.setItem(KEY, STAMP);
+          } catch (e) { if (!manual) return; }
+          var next = new URL(window.location.href);
+          next.searchParams.set("_tos_boot", manual ? String(Date.now()) : STAMP);
+          window.location.replace(next.pathname + next.search + next.hash);
+        }
+        function restoreNormalUrl() {
+          try {
+            sessionStorage.removeItem(KEY);
+            var url = new URL(window.location.href);
+            if (url.searchParams.has("_tos_boot")) {
+              url.searchParams.delete("_tos_boot");
+              window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+            }
+          } catch (e) { /* optional browser storage */ }
+        }
+        window.addEventListener("error", function (event) {
+          if (!waiting()) return;
+          var target = event.target;
+          if (target && target.tagName === "SCRIPT" && target.type === "module") {
+            showRetry();
+            window.setTimeout(function () { freshNavigation(false); }, 250);
+          }
+        }, true);
+        window.setTimeout(showRetry, 12000);
+        window.setTimeout(function () {
+          if (waiting()) freshNavigation(false);
+          else restoreNormalUrl();
+        }, 18000);
+        document.addEventListener("click", function (event) {
+          if (event.target && event.target.id === "tos-boot-retry") freshNavigation(true);
+        });
+      })();
+    </script>
+  <link rel="stylesheet" data-tos-tws-href="/tdoc-panels-chat-dock-20261130-v25-tws-scope.css?v=25">
+<script type="application/json" data-tos-tws-script="/tws-live-layout-perf-20261204-v3-tcs-native.js?v=2"></script>
+
+
+<link rel="stylesheet" data-tos-tws-href="/tws-dashboard-layout-20261129-v17.css?v=18">
+<link rel="stylesheet" data-tos-tws-href="/tws-sheets-toolbar-single-row-20261203-v4.css">
+<link rel="stylesheet" data-tos-tws-href="/tws-sheets-view-options-20261204-v1.css">
+<link rel="stylesheet" data-tos-tws-href="/tws-sheets-relative-insert-20261204-v1.css">
+<link rel="stylesheet" data-tos-tws-href="/tws-slides-toolbar-single-row-20261204-v1.css">
+<link rel="stylesheet" data-tos-tws-href="/tws-docs-menu-single-row-20261204-v1.css">
+
+<script type="application/tos-workspace-script" data-ramzy-settings-backups-parity-runtime="v3">
+(function () {
+  var HREF = "/ramzy-settings-backups-parity-v2.css?v=20261130-v40filters1";
+  var ATTR = "data-ramzy-settings-backups-parity";
+  function ensureLast() {
+    var link = document.querySelector('link[' + ATTR + ']');
+    if (!link) {
+      link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = HREF;
+      link.setAttribute(ATTR, "v3");
+    } else if (!link.href || link.getAttribute("href") !== HREF) {
+      link.href = HREF;
+    }
+    var sheets = Array.prototype.filter.call(
+      document.querySelectorAll('link[rel~="stylesheet"],link[rel~="tos-css-source"],style'),
+      function (node) { return node !== link; }
+    );
+    var last = sheets.length ? sheets[sheets.length - 1] : null;
+    if (!link.isConnected) {
+      if (last && last.parentNode) last.parentNode.insertBefore(link, last.nextSibling);
+      else (document.body || document.head).appendChild(link);
+      return;
+    }
+    if (last && (link.compareDocumentPosition(last) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+      last.parentNode.insertBefore(link, last.nextSibling);
+    }
+  }
+  ensureLast();
+  var styleSelector='link[rel~="stylesheet"],link[rel~="tos-css-source"],style';
+  var observer = new MutationObserver(function (records) {
+    if (records.some(function (record) {
+      return Array.prototype.some.call(record.addedNodes,function(node){return node.nodeType===1&&(node.matches(styleSelector)||node.querySelector(styleSelector));}) ||
+        Array.prototype.some.call(record.removedNodes,function(node){return node.nodeType===1&&(node.matches(styleSelector)||node.querySelector(styleSelector));});
+    })) ensureLast();
+  });
+  observer.observe(document.documentElement, { childList: true, subtree: true });
+  window.__ramzyBackupsParityObserverV3 = observer;
+})();
+</script>
+
+<link rel="stylesheet" data-tos-tws-href="/tws-docs-stage1-20261129-v1.css?v=1">
+<link rel="stylesheet" href="/tws-sharing-security-backup-parity-20261129-v2.css?v=2">
+<link rel="stylesheet" data-tos-tws-href="/tws-docs-phase12-20261129-v1.css?v=3">
+<link rel="stylesheet" data-tos-tws-href="/tws-docs-phase14-20261130-v1.css?v=4">
+<link rel="stylesheet" data-tos-tws-href="/tws-docs-phase5-fonts-20261129-v1.css?v=1">
+
+
+<link rel="stylesheet" href="/tos-media-buyer-sidebar-bridge-v1.css?v=20261121-6">
+<link rel="stylesheet" href="/tos-module-sidebar-order-v6a.css">
+<script type="application/tos-workspace-script" defer data-src="/tos-media-buyer-sidebar-bridge-v13.js"></script>
+<script type="application/tos-workspace-script" defer data-src="/tos-module-sidebar-order-v8.js"></script>
+<link rel="stylesheet" href="/tos-mcp-native-v3.css?v=focus9">
+<link rel="stylesheet" href="/ramzy-vault-dark-input-v1.css?v=20261204-1">
+<script data-tos-route-assets="tws-v2-validated">
+(function(){"use strict";
+ if(window.__tosTwsRouteAssetsV2)return;
+ window.__tosTwsRouteAssetsV2=true;
+ var ready=false;
+ async function activate(){
+  if(ready||!/^\/tws(?:\/|$)|^\/tws-casual-runtime(?:\/|$)/.test(location.pathname))return;
+  ready=true;
+  document.querySelectorAll('link[data-tos-tws-href]').forEach(function(link){link.href=link.getAttribute('data-tos-tws-href')});
+  var placeholder=document.querySelector('[data-tos-tws-script]');
+  if(!placeholder)return;
+  var src=placeholder.getAttribute('data-tos-tws-script');
+  try{
+   var response=await fetch(src,{credentials:'same-origin'});
+   if(!response.ok)throw new Error('HTTP '+response.status+' loading '+src);
+   var code=await response.text();
+   try{new Function(code)}catch(syntaxError){console.error('[TWS script guard] rejected invalid route script',src,syntaxError);placeholder.remove();return}
+   var script=document.createElement('script');
+   script.dataset.tosValidatedSource=src;
+   script.textContent=code;
+   placeholder.after(script);
+  }catch(error){console.error('[TWS script guard] route script injection failed',src,error)}
+ }
+ ['pushState','replaceState'].forEach(function(key){var original=history[key];history[key]=function(){var result=original.apply(this,arguments);activate();return result}});
+ window.addEventListener('popstate',activate);
+ if(document.readyState==='complete')activate();else window.addEventListener('load',activate,{once:true});
+})();
+</script>
+<script data-tos-workspace-auth-gate="v2-validated">
+(function(){
+ let started=false,obs=null;
+ function known(){try{return Boolean(JSON.parse(localStorage.getItem("tamiyouz_user")||"null")?.id)}catch{return false}}
+ async function start(){
+  if(started||!known()||document.querySelector("[data-tos-login]"))return;
+  started=true;obs?.disconnect();
+  const items=[...document.querySelectorAll('script[type="application/tos-workspace-script"]')];
+  for(const old of items){
+   const next=document.createElement("script");
+   for(const attr of old.attributes)if(!["type","data-src","defer"].includes(attr.name))next.setAttribute(attr.name,attr.value);
+   let code="",source=old.dataset.src||"inline workspace script";
+   try{
+    if(old.dataset.src){
+     const response=await fetch(old.dataset.src,{credentials:"same-origin"});
+     if(!response.ok)throw new Error("HTTP "+response.status+" loading "+old.dataset.src);
+     code=await response.text();
+    }else code=old.textContent||"";
+    // Compile the exact code before inserting an executable script node.
+    new Function(code);
+   }catch(error){
+    console.error("[TOS script guard] skipped invalid injected script",source,error);
+    old.remove();
+    continue;
+   }
+   if(old.dataset.src){next.async=false;next.textContent=code;next.dataset.tosValidatedSource=old.dataset.src}
+   else next.textContent=code;
+   old.replaceWith(next);
+  }
+ }
+ function boot(){
+  const root=document.getElementById("root");if(!root)return;
+  obs=new MutationObserver(()=>{start().catch(error=>console.error("[TOS script guard] loader failed",error))});
+  obs.observe(root,{childList:true,subtree:true});
+  start().catch(error=>console.error("[TOS script guard] loader failed",error));
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot,{once:true});else boot();
+})();
+</script>
+</body>
+</html>
